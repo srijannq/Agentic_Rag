@@ -1,6 +1,9 @@
-def main():
-    print("Hello from agentic-rag!")
+from dotenv import load_dotenv
+
+load_dotenv()
+from graph.graph import app
 
 
 if __name__ == "__main__":
-    main()
+    res = app.invoke({"question": "what is the capital of France?"})
+    print(res)
